@@ -1,0 +1,10 @@
+{
+  "name": "anna-executa-plugin",
+  "version": "1.0.0",
+  "description": "Executa Plugin for Anna Runtime using stdio JSON-RPC",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
