@@ -1,0 +1,10 @@
+{
+  "name": "Project Naive",
+  "permissions": [
+    "llm.complete",
+    "storage.get",
+    "storage.set",
+    "agent.session",
+    "chat.window"
+  ]
+}
